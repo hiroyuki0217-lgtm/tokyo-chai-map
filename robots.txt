@@ -1,10 +1,2 @@
-# CHAI TIMES（チャイタイムズ）｜robots.txt
 User-agent: *
-Allow: /
-Disallow: /*.py$
-Disallow: /UPDATE.md
-Disallow: /DEPLOY.md
-Disallow: /daily-update.yml
-Disallow: /sns_out/
-
-Sitemap: https://hiroyuki0217-lgtm.github.io/tokyo-chai-map/sitemap.xml
+Disallow: /
